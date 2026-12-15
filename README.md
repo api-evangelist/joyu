@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Joyu is a company currently lacking publicly verifiable information. The stub was created from secondary-market-caplight data and awaits further discovery to provide a detailed overview of its services, market focus, and operational scope.
+Joyu appears to be a company operating in the travel and tourism sector, but publicly available information about its business model, products, or services is extremely limited. Existing data originates from secondary market sources that list the company without providing a corporate website, official documentation, or verifiable contact details. No developer portal, API reference, or machine‑readable contract has been discovered on any domain associated with Joyu, and attempts to resolve https://joyu.com result in no response. Consequently, the company’s public presence remains ambiguous, and further research would be required to confirm its operations, target market, and any technical offerings.
 
 **Areas:** Company · Travel · Planning · Tourism · Services
 
